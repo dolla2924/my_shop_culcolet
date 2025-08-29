@@ -1,0 +1,313 @@
+/* Basic reset for margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+/* Body styling: light background color, dark text color, and font family */
+body {
+    background-color: #f0f2f5; /* Light gray background */
+    color: #333; /* Dark text color */
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Ensure body takes full viewport height */
+}
+
+/* Main container for the application */
+.curds {
+    background-color: #ffffff; /* White background for the card */
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+    padding: 30px;
+    width: 90%; /* Adjusted width for better responsiveness */
+    max-width: 900px; /* Max width for larger screens */
+    margin: 20px auto; /* Center with vertical margin */
+}
+
+/* Header styling */
+.head {
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    color: #007bff; /* Blue for header */
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.head p {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* New: Profile photo styling */
+.profile-photo {
+    width: 100px; /* Adjust size as needed */
+    height: 100px;
+    border-radius: 50%; /* Make it a circle */
+    overflow: hidden; /* Hide anything outside the circle */
+    margin: 0 auto 15px; /* Center the photo and add bottom margin */
+    border: 3px solid #007bff; /* Add a border to the circle */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensure the image covers the entire container without distortion */
+}
+
+/* Input field general styling */
+input {
+    width: 100%;
+    height: 40px; /* Slightly taller for better touch target */
+    outline: none;
+    border: 1px solid #ddd; /* Light border */
+    background-color: #f9f9f9; /* Very light background */
+    margin: 8px 0; /* More vertical margin */
+    border-radius: 8px; /* Slightly less rounded corners */
+    padding: 0 15px; /* Padding inside input */
+    color: #333; /* Dark text color */
+    font-size: 1em;
+    transition: border-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+input::placeholder {
+    color: #aaa; /* Lighter placeholder text */
+}
+
+/* Input focus styling */
+input:focus {
+    border-color: #007bff; /* Blue border on focus */
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25); /* Soft blue glow */
+    background-color: #fff; /* White background on focus */
+}
+
+/* Price input fields specific width */
+.price {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Space between price input and total display */
+}
+
+.price input {
+    flex-grow: 1; /* Allow price input to take available space */
+    width: auto; /* Override 100% width */
+}
+
+/* Total display styling */
+#total {
+    background-color: #28a745; /* Green background for total */
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    display: inline-block;
+    min-width: 100px; /* Ensure it has a minimum width */
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+/* Content before total to display "Total :" */
+#total::before {
+    content: "Price: "; /* Changed to "Price" */
+}
+
+/* Button general styling */
+button {
+    width: 100%;
+    padding: 12px; /* Increased padding for better touch targets */
+    border-radius: 8px; /* Consistent rounded corners */
+    border: none;
+    cursor: pointer;
+    background-color: #007bff; /* Primary blue for buttons */
+    color: white;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    margin-top: 15px; /* Space above buttons */
+    box-shadow: 0 2px 5px rgba(0, 123, 255, 0.2);
+}
+
+/* Button hover styling */
+button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    transform: translateY(-2px); /* Slight lift effect */
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+
+/* Search block buttons container */
+.btnsearch {
+    display: flex;
+    justify-content: center; /* Center the single search button */
+    gap: 15px; /* Space between search buttons */
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+/* Individual search button width */
+.btnsearch button {
+    width: 100%; /* Make the single search button full width in its container */
+    max-width: 250px; /* Limit max width for aesthetic */
+    background-color: #6c757d; /* Gray for search buttons */
+    box-shadow: 0 2px 5px rgba(108, 117, 125, 0.2);
+}
+
+.btnsearch button:hover {
+    background-color: #5a6268; /* Darker gray on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(108, 117, 125, 0.3);
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    text-align: center;
+    margin: 25px 0; /* More margin for better spacing */
+    border-collapse: collapse; /* Collapse borders for a cleaner look */
+    background-color: #fff; /* White background for table */
+    border-radius: 8px;
+    overflow: hidden; /* Ensures rounded corners apply to table content */
+}
+
+/* Table header styling */
+table th {
+    text-transform: uppercase;
+    background-color: #e9ecef; /* Light gray background for table headers */
+    color: #495057; /* Darker text for headers */
+    padding: 12px;
+    border-bottom: 2px solid #dee2e6; /* Light border at the bottom of headers */
+    font-size: 0.9em;
+}
+
+/* Table data and header cell padding */
+td, th {
+    padding: 10px;
+    border: 1px solid #e9ecef; /* Very light border for cells */
+}
+
+/* Styling for alternating table rows for better readability */
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa; /* Lighter background for even rows */
+}
+
+tbody tr:hover {
+    background-color: #e2e6ea; /* Highlight row on hover */
+}
+
+/* Update and Delete buttons within the table */
+td button {
+    width: auto; /* Allow buttons to size based on content */
+    padding: 6px 12px;
+    font-size: 0.85em;
+    margin: 0 5px;
+    border-radius: 5px;
+    box-shadow: none; /* Remove shadow for inner table buttons */
+    transform: none; /* Remove lift effect for inner table buttons */
+}
+
+td button#update {
+    background-color: #ffc107; /* Orange for update */
+    color: #333;
+}
+
+td button#update:hover {
+    background-color: #e0a800; /* Darker orange on hover */
+}
+
+td button#delete {
+    background-color: #dc3545; /* Red for delete */
+}
+
+td button#delete:hover {
+    background-color: #c82333; /* Darker red on hover */
+}
+
+
+/* Delete All button specific styling */
+#deleteAllBtn button {
+    background-color: #dc3545; /* Red background for delete all button */
+    margin-bottom: 15px; /* Space below the delete all button */
+    box-shadow: 0 2px 5px rgba(220, 53, 69, 0.2);
+}
+
+#deleteAllBtn button:hover {
+    background-color: #c82333; /* Darker red on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(220, 53, 69, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .curds {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .price {
+        flex-direction: column; /* Stack price input and total on small screens */
+        align-items: flex-start;
+    }
+
+    .price input {
+        width: 100%;
+    }
+
+    .btnsearch {
+        flex-direction: column; /* Stack search buttons on small screens */
+        gap: 10px;
+    }
+
+    .btnsearch button {
+        width: 100%;
+    }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+
+    tr {
+        margin-bottom: 15px;
+        border: 1px solid #e9ecef;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    td {
+        border: none;
+        position: relative;
+        padding-left: 50%;
+        text-align: right;
+    }
+
+    td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 0;
+        width: 45%;
+        padding-left: 10px;
+        font-weight: bold;
+        text-align: left;
+        color: #555;
+    }
+
+    td:nth-of-type(1)::before { content: "ID:"; }
+    td:nth-of-type(2)::before { content: "Title:"; }
+    td:nth-of-type(3)::before { content: "Serial No.:"; }
+    td:nth-of-type(4)::before { content: "Price:"; }
+    td:nth-of-type(5)::before { content: "Update:"; }
+    td:nth-of-type(6)::before { content: "Delete:"; }
+}
+h2{
+    display: inline-block;
+    justify-content: space-between;
+}
